@@ -1,0 +1,28 @@
+{
+  "name": "maxcv",
+  "displayName": "MaxCV",
+  "version": "1.0.0",
+  "description": "Assess your CV against a job posting and tailor it to the offer while keeping to your real experience.",
+  "author": {
+    "name": "MaxCV",
+    "email": "support@coderai.dev",
+    "url": "https://maxcv.ai/"
+  },
+  "homepage": "https://maxcv.ai/resume-mcp",
+  "repository": "https://github.com/CoderAI-dev/maxcv-claude-plugin",
+  "license": "MIT",
+  "keywords": [
+    "resume",
+    "cv",
+    "job-search",
+    "ats",
+    "cover-letter",
+    "mcp"
+  ],
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://maxcv.ai/resume-mcp",
+  "supportUrl": "https://maxcv.ai/privacy_policy#changes-contact",
+  "privacyPolicyUrl": "https://maxcv.ai/privacy_policy",
+  "termsOfServiceUrl": "https://maxcv.ai/terms",
+  "mcpServers": "./.mcp.json"
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "maxcv": {
+      "type": "http",
+      "url": "https://maxcv.ai/mcp"
+    }
+  }
+}

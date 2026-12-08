@@ -1,0 +1,16 @@
+{
+  "name": "maxcv",
+  "description": "MaxCV plugin for Claude: assess and tailor your CV to a job posting.",
+  "owner": {
+    "name": "MaxCV",
+    "email": "support@coderai.dev"
+  },
+  "plugins": [
+    {
+      "name": "maxcv",
+      "source": "./",
+      "description": "Assess your CV against a job posting and tailor it to the offer while keeping to your real experience.",
+      "category": "productivity"
+    }
+  ]
+}
