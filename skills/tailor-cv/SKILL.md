@@ -42,8 +42,9 @@ the right posting.
 
 ## Typical flows
 
-**Check the fit, then decide.** Run `score_cv`. Report the score and the
-missing phrases. Then ask which gaps reflect experience the user really has
+**Check the fit, then decide.** Run `score_cv`. Report the score and what
+is missing: the missing phrases (`offer-phrase-coverage-v1`) or the unmet
+requirements (`jev-probability-v1`). Then ask which gaps reflect experience the user really has
 but did not write down, and which are genuine gaps. Only the first kind belongs
 in the CV.
 
@@ -57,15 +58,18 @@ then tailor only for the offer the user picks.
 
 ## Reading the results
 
-- `score_cv` returns `matchScore`, an `assessment` with phrase counts and the
-  matched and missing phrase lists, and `method`
-  (`offer-phrase-coverage-v1`). `phraseCount` is the denominator.
-- Matching is literal: "Built APIs" does not match the offer phrase "Build
-  APIs". A missing phrase can mean the CV says the same thing in other words.
+- `score_cv` returns `matchScore`, an `assessment` and `method`. With
+  `offer-phrase-coverage-v1` the assessment has phrase counts and the matched
+  and missing phrase lists; `phraseCount` is the denominator.
+- With `jev-probability-v1` the assessment lists requirements with
+  probabilities (`matchedCount`, `requirements`); there are no phrase lists.
+- Phrase matching is literal: "Built APIs" does not match the offer phrase
+  "Build APIs". A missing phrase can mean the CV says the same thing in other
+  words.
 - `tailor_cv` returns `originalScore`, `tailoredMatchScore`, `tailoredCV`,
   `jobAnalysis`, `roleFit`, `interviewPrep` and, when available,
   `coverLetter`.
-- A score describes phrase coverage of these two documents. It is not an
+- A score describes how these two documents match. It is not an
   employer's ATS score and not a probability of being hired; present it that
   way.
 
